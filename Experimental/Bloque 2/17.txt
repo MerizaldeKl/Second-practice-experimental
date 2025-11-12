@@ -1,0 +1,39 @@
+//Inicio
+//  Definir numeros = [45, 678, 12345]
+
+//  Para cada n en numeros hacer
+//    contador ← 0
+//    Si n = 0 Entonces
+//       contador ← 1
+//    Sino
+//       Mientras n > 0 hacer
+//         n ← (n - (n MOD 10)) / 10
+//         contador ← contador + 1
+//       FinMientras
+//    FinSi
+
+//    Escribir n_original, " → ", contador, " dígitos"
+//  FinPara
+//Fin
+
+function contarDigitos() {
+  let numeros = [45, 678, 12345];
+
+  for (let i = 0; i < numeros.length; i++) {
+    let n = numeros[i];
+    let contador = 0;
+
+    if (n === 0) {
+      contador = 1;
+    } else {
+      while (n > 0) {
+        n = (n - (n % 10)) / 10;
+        contador++;
+      }
+    }
+
+    alert(numeros[i] + " → " + contador + " dígitos");
+  }
+}
+
+contarDigitos();

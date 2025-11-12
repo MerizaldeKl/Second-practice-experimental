@@ -1,0 +1,38 @@
+//Inicio
+//  Definir lista numeros = [6, 10, 15]
+
+//  Para cada número n en la lista numeros hacer
+//    Escribir n, " → "
+
+//    Para j desde 1 hasta n hacer
+//      Si n módulo j es igual a 0 Entonces
+//        Escribir j (sin salto de línea)
+//      FinSi
+//    FinPara
+
+//    Escribir salto de línea
+//  FinPara
+//Fin
+
+function divisoresLista() {
+  let numeros = [6, 10, 15];
+
+  for (let i = 0; i < numeros.length; i++) {
+    let n = numeros[i];
+    let texto = n + " → ";
+
+    for (let j = 1; j <= n; j++) {
+      if (n % j === 0) {
+        texto = texto + j;
+        if (j < n) {
+          texto = texto + ", ";
+        }
+      }
+    }
+
+    alert(texto);
+  }
+}
+
+divisoresLista();
+

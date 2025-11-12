@@ -1,0 +1,48 @@
+//Inicio
+//    Escribir "Ingrese un número:"
+//    Leer n
+
+//    Si n <= 0 entonces
+//        Escribir "Error: ingrese un número válido."
+//        Fin
+//    FinSi
+
+//    Definir suma = 0
+
+//    Para i desde 1 hasta n - 1 hacer
+//        Si n MOD i = 0 entonces
+//            suma = suma + i
+//        FinSi
+//    FinPara
+
+//    Si suma = n entonces
+//        Escribir n, " es un número perfecto."
+//    Sino
+//        Escribir n, " no es un número perfecto."
+//    FinSi
+//Fin
+
+function NumeroPerfecto() {
+  let n = parseInt(prompt("Ingrese un número:"));
+  if (isNaN(n) || n <= 0) {
+    alert("Error: Ingrese un número válido y positivo.");
+    return;
+  }
+
+  let suma = 0;
+
+  for (let i = 1; i < n; i++) {
+    if (n % i === 0) {
+      suma += i;
+    }
+  }
+
+  if (suma === n) {
+    alert(n + " es un número perfecto.");
+  } else {
+    alert(n + " no es un número perfecto.");
+  }
+}
+
+NumeroPerfecto();
+

@@ -1,0 +1,35 @@
+//Inicio
+//  Definir lista numeros = [6, 12, 28]
+
+//  Para cada número n en la lista numeros hacer
+//    suma ← 0
+
+//    Para j desde 1 hasta n hacer
+//      Si n módulo j es igual a 0 Entonces
+//        suma ← suma + j
+//      FinSi
+//    FinPara
+
+//    Escribir n, " → ", suma
+//  FinPara
+//Fin
+
+function sumaDivisoresLista() {
+  let numeros = [6, 12, 28];
+
+  for (let i = 0; i < numeros.length; i++) {
+    let n = numeros[i];
+    let suma = 0;
+
+    for (let j = 1; j <= n; j++) {
+      if (n % j === 0) {
+        suma = suma + j;
+      }
+    }
+
+    alert(n + " → " + suma);
+  }
+}
+
+sumaDivisoresLista();
+

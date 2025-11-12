@@ -1,0 +1,40 @@
+//Inicio
+//  Escribir "Ingrese el número a sumar:"
+//  Leer numero
+
+//  Escribir "Ingrese cuántas veces desea sumarlo:"
+//  Leer veces
+
+//  Si veces < 0 Entonces
+//    Escribir "Error: ingrese un número de veces válido."
+//    Fin
+//  FinSi
+
+//  resultado ← 0
+
+//  Para i ← 1 Hasta veces Hacer
+//    resultado ← resultado + numero
+//  FinPara
+
+//  Escribir "Resultado =", resultado
+//Fin
+
+function sumasSucesivas() {
+  let numero = parseInt(prompt("Ingrese el número a sumar:"));
+  let veces = parseInt(prompt("Ingrese cuántas veces desea sumarlo:"));
+
+  if (isNaN(numero) || isNaN(veces) || veces < 0) {
+    alert("Error: ingrese valores válidos.");
+    return;
+  }
+
+  let resultado = 0;
+
+  for (let i = 1; i <= veces; i++) {
+    resultado = resultado + numero;
+  }
+
+  alert(`Resultado = ${resultado}`);
+}
+
+sumasSucesivas();

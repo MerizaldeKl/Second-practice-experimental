@@ -1,0 +1,28 @@
+//Inicio
+//  Definir numeros = [15, 22, 30]
+//  Definir valor_resta = 4
+
+//  Para cada num en numeros hacer
+//    Mientras num > valor_resta hacer
+//      num ← num - valor_resta
+//    FinMientras
+//    Escribir num_original, " → ", num
+//  FinPara
+//Fin
+
+function restasSucesivas() {
+  let numeros = [15, 22, 30];
+  let valor_resta = 4;
+
+  for (let i = 0; i < numeros.length; i++) {
+    let num = numeros[i];
+
+    while (num > valor_resta) {
+      num = num - valor_resta;
+    }
+
+    alert(numeros[i] + " → " + num);
+  }
+}
+
+restasSucesivas();

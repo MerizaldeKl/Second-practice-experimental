@@ -1,0 +1,38 @@
+//Inicio
+//  Escribir "Ingrese el número a sumar:"
+//  Leer numero
+
+//  Escribir "Ingrese cuántas veces desea sumarlo:"
+//  Leer veces
+
+//  Si veces < 0 Entonces
+//    Escribir "Error: ingrese un número de veces válido."
+//    Fin
+//  FinSi
+
+//  resultado ← 0
+
+//  Para i ← 1 Hasta veces Hacer
+//    resultado ← resultado + numero
+//  FinPara
+
+//  Escribir "Resultado =", resultado
+//Fin
+
+function factorial() {
+  let n = parseInt(prompt("Ingrese un número entero no negativo:"));
+
+  if (isNaN(n) || n < 0) {
+    alert("Error: debe ingresar un entero no negativo.");
+    return;
+  }
+
+  let fact = 1;
+  for (let i = 1; i <= n; i++) {
+    fact *= i; // fact = fact * i
+  }
+
+  alert(`${n}! = ${fact}`);
+}
+
+factorial();

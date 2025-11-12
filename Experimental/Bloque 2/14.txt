@@ -1,0 +1,46 @@
+//Inicio
+//  Definir lista numeros = [6, 10, 28, 30]
+//  Definir texto resultado = ""
+
+//  Para cada número n en numeros hacer
+//    suma ← 0
+
+//    Para j desde 1 hasta n - 1 hacer
+//      Si n módulo j = 0 Entonces
+//        suma ← suma + j
+//      FinSi
+//    FinPara
+
+//    Si suma = n Entonces
+//      Agregar n al texto resultado
+//    FinSi
+//  FinPara
+
+//  Escribir "Números perfectos: ", resultado
+//Fin
+
+function numerosPerfectos() {
+  let numeros = [6, 10, 28, 30];
+  let resultado = "";
+
+  for (let i = 0; i < numeros.length; i++) {
+    let n = numeros[i];
+    let suma = 0;
+
+    // Calcular la suma de divisores sin incluir el número mismo
+    for (let j = 1; j < n; j++) {
+      if (n % j === 0) {
+        suma = suma + j;
+      }
+    }
+
+    // Verificar si el número es perfecto
+    if (suma === n) {
+      resultado = resultado + n + ", ";
+    }
+  }
+
+  alert("Números perfectos: " + resultado);
+}
+
+numerosPerfectos();

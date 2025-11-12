@@ -1,0 +1,39 @@
+//Inicio
+//    Escribir "Ingrese un número:"
+//    Leer n
+//    n = valor absoluto de n
+//    contador = 0
+
+//    Si n = 0 Entonces
+//        contador = 1
+//    Sino
+//       Mientras n > 0 hacer
+//            n = n DIV 10
+//            contador = contador + 1
+//        FinMientras
+//    FinSi
+
+//    Escribir "Cantidad de dígitos: ", contador
+//Fin
+
+function ContarDigitos() {
+  let n = parseInt(prompt("Ingrese un número:"));
+  let contador = 0;
+
+  if (n < 0) {
+    n = -n;
+  }
+
+  if (n === 0) {
+    contador = 1;
+  } else {
+    while (n > 0) {
+      n = parseInt(n / 10);
+      contador++;
+    }
+  }
+
+  alert("Cantidad de dígitos: " + contador);
+}
+
+ContarDigitos();

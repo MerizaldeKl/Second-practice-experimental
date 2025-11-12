@@ -1,0 +1,41 @@
+//Inicio
+//    Escribir "Ingrese un número:"
+//    Leer n
+
+//    Si n <= 0 entonces
+//        Escribir "Error: ingrese un número válido."
+//        Fin
+//    FinSi
+
+//    Definir texto = "Divisores: "
+
+//    Para i desde 1 hasta n hacer
+//        Si n MOD i = 0 entonces
+//            texto = texto + i + ", "
+//        FinSi
+//    FinPara
+
+//    Escribir texto
+//Fin
+
+function Divisores() {
+  let n = parseInt(prompt("Ingrese un número:"));
+  if (isNaN(n) || n <= 0) {
+    alert("Error: Ingrese un número válido y positivo.");
+    return;
+  }
+
+  let texto = "Divisores: ";
+
+  for (let i = 1; i <= n; i++) {
+    if (n % i === 0) {
+      texto += i;
+      if (i < n) texto += ", ";
+    }
+  }
+
+  alert(texto);
+}
+
+Divisores();
+

@@ -1,0 +1,28 @@
+//Inicio
+//  Definir numeros = [3, 4, 5]
+
+//  Para cada n en numeros hacer
+//    fact ← 1
+//    Para j ← 1 Hasta n hacer
+//      fact ← fact * j
+//    FinPara
+//    Escribir n, "! = ", fact
+//  FinPara
+//Fin
+
+function factorialVarios() {
+  let numeros = [3, 4, 5];
+
+  for (let i = 0; i < numeros.length; i++) {
+    let n = numeros[i];
+    let fact = 1;
+
+    for (let j = 1; j <= n; j++) {
+      fact = fact * j;
+    }
+
+    alert(n + "! = " + fact);
+  }
+}
+
+factorialVarios();

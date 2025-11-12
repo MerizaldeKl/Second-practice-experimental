@@ -1,0 +1,35 @@
+//Inicio
+//  Definir numeros = [123, 456, 780]
+
+//  Para cada n en numeros hacer
+//    invertido ← 0
+
+//    Mientras n > 0 hacer
+//      digito ← n MOD 10
+//      invertido ← invertido * 10 + digito
+//      n ← (n - digito) / 10
+//    FinMientras
+
+//    Escribir n_original, " → ", invertido
+//  FinPara
+//Fin
+
+function invertirNumeros() {
+  let numeros = [123, 456, 780];
+
+  for (let i = 0; i < numeros.length; i++) {
+    let n = numeros[i];
+    let invertido = 0;
+
+    while (n > 0) {
+      let digito = n % 10;       
+      invertido = invertido * 10 + digito; 
+      n = (n - digito) / 10;    
+    }
+
+    alert(numeros[i] + " → " + invertido);
+  }
+}
+
+invertirNumeros();
+

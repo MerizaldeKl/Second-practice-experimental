@@ -1,0 +1,57 @@
+//Inicio
+//    Escribir "Ingrese cuántos términos desea:"
+//    Leer n
+
+//    Si n <= 0 entonces
+//        Escribir "Error: ingrese un número positivo."
+//        Fin
+//    FinSi
+
+//    Definir a = 0
+//    Definir b = 1
+//    Definir texto = ""
+
+//    Si n >= 1 entonces
+//        texto = texto + a
+//    FinSi
+
+//    Si n >= 2 entonces
+//        texto = texto + ", " + b
+//    FinSi
+
+//    Para i desde 3 hasta n hacer
+//        c = a + b
+//        texto = texto + ", " + c
+//        a = b
+//        b = c
+//    FinPara
+
+//    Escribir "Serie: ", texto
+//Fin
+
+function Fibonacci() {
+  let n = parseInt(prompt("Ingrese cuántos términos desea:"));
+  if (isNaN(n) || n <= 0) {
+    alert("Error: ingrese un número positivo.");
+    return;
+  }
+
+  let a = 0;
+  let b = 1;
+  let serie = "";
+
+  if (n >= 1) serie += a;        
+  if (n >= 2) serie += ", " + b; 
+
+  for (let i = 3; i <= n; i++) {
+    let c = a + b;
+    serie += ", " + c;
+    a = b;
+    b = c;
+  }
+
+  alert("Serie: " + serie);
+}
+
+Fibonacci();
+

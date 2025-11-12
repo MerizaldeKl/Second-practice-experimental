@@ -1,0 +1,36 @@
+//Inicio
+//  Escribir "Ingrese el número inicial:"
+//  Leer numero
+
+//  Escribir "Ingrese el valor a restar:"
+//  Leer valor
+
+//  Si valor <= 0 Entonces
+//    Escribir "Error: el valor a restar debe ser mayor que cero."
+//    Fin
+//  FinSi
+
+//  Mientras numero > 0 Hacer
+//    numero ← numero - valor
+//  FinMientras
+
+//  Escribir "Resultado final:", numero
+//Fin
+
+function restasSucesivas() {
+  let numero = parseInt(prompt("Ingrese el número inicial:"));
+  let valor = parseInt(prompt("Ingrese el valor a restar:"));
+
+  if (isNaN(numero) || isNaN(valor) || valor <= 0) {
+    alert("Error: ingrese valores válidos.");
+    return;
+  }
+
+  while (numero > 0) {
+    numero = numero - valor;
+  }
+
+  alert(`Resultado final: ${numero}`);
+}
+
+restasSucesivas();

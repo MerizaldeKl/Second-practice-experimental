@@ -1,0 +1,50 @@
+//Inicio
+//    Escribir "Ingrese un número:"
+//    Leer n
+
+//    Si n <= 1 entonces
+//        Escribir "Debe ingresar un número mayor que 1."
+//        Fin
+//    FinSi
+
+//    Definir esPrimo = Verdadero
+
+//    Para i desde 2 hasta n - 1 hacer
+//        Si n MOD i = 0 entonces
+//            esPrimo = Falso
+//            Salir del ciclo
+//        FinSi
+//    FinPara
+
+//    Si esPrimo entonces
+//        Escribir n, " es un número primo."
+//    Sino
+//        Escribir n, " no es un número primo."
+//   FinSi
+//Fin
+
+function NumeroPrimo() {
+  let n = parseInt(prompt("Ingrese un número:"));
+  if (isNaN(n) || n <= 1) {
+    alert("Ingrese un número mayor que 1.");
+    return;
+  }
+
+  let esPrimo = true;
+
+  for (let i = 2; i < n; i++) {
+    if (n % i === 0) {
+      esPrimo = false;
+      break;
+    }
+  }
+
+  if (esPrimo) {
+    alert(n + " es un número primo.");
+  } else {
+    alert(n + " no es un número primo.");
+  }
+}
+
+NumeroPrimo();
+

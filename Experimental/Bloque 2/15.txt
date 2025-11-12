@@ -1,0 +1,45 @@
+//Inicio
+//  Definir lista numeros = [5, 6, 7, 8, 11]
+//  Definir texto resultado = ""
+
+//  Para cada número n en numeros hacer
+//    divisores ← 0
+
+//    Para j desde 1 hasta n hacer
+//      Si n módulo j = 0 Entonces
+//        divisores ← divisores + 1
+//     FinSi
+//    FinPara
+
+//    Si divisores = 2 Entonces
+//      Agregar n al texto resultado
+//    FinSi
+//  FinPara
+
+//  Escribir "Primos: ", resultado
+//Fin
+
+function numerosPrimos() {
+  let numeros = [5, 6, 7, 8, 11];
+  let resultado = "";
+
+  for (let i = 0; i < numeros.length; i++) {
+    let n = numeros[i];
+    let divisores = 0;
+
+    for (let j = 1; j <= n; j++) {
+      if (n % j === 0) {
+        divisores++;
+      }
+    }
+
+    if (divisores === 2) {
+      resultado = resultado + n + ", ";
+    }
+  }
+
+  alert("Primos: " + resultado);
+}
+
+numerosPrimos();
+

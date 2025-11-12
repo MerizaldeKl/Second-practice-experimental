@@ -1,0 +1,29 @@
+//Inicio
+//    Escribir "Ingrese un número:"
+//    Leer n
+//    Definir invertido = 0
+
+//    Mientras n > 0 hacer
+//        digito = n MOD 10
+//        invertido = invertido * 10 + digito
+//       n = n DIV 10
+//    FinMientras
+
+//    Escribir "Número invertido: ", invertido
+//Fin
+
+function InvertirNumero() {
+  let n = parseInt(prompt("Ingrese un número:"));
+  let invertido = 0;
+
+  while (n > 0) {
+    let digito = n % 10;          // 1️⃣ Tomar el último dígito
+    invertido = invertido * 10 + digito; // 2️⃣ Agregarlo al número invertido
+    n = Math.floor(n / 10);       // 3️⃣ Quitar el último dígito del original
+  }
+
+  alert("Número invertido: " + invertido);
+}
+
+InvertirNumero();
+

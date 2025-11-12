@@ -1,0 +1,44 @@
+//Inicio
+//  Definir lista n_valores = [5, 8, 10]
+
+//  Para cada número n en la lista n_valores hacer
+//    Definir a ← 0
+//    Definir b ← 1
+//    Escribir "Fibonacci(", n, "): "
+
+//    Para j desde 1 hasta n hacer
+//      Escribir a (sin salto de línea)
+//      siguiente ← a + b
+//      a ← b
+//      b ← siguiente
+//    FinPara
+
+//    Escribir salto de línea
+//  FinPara
+//Fin
+
+function fibonacciLista() {
+  let n_valores = [5, 8, 10];
+
+  for (let i = 0; i < n_valores.length; i++) {
+    let n = n_valores[i];
+    let a = 0;
+    let b = 1;
+    let serie = "";
+
+    for (let j = 0; j < n; j++) {
+      serie = serie + a;
+      if (j < n - 1) {
+        serie = serie + ", ";
+      }
+      let siguiente = a + b;
+      a = b;
+      b = siguiente;
+    }
+
+    alert(`Fibonacci(${n}): ${serie}`);
+  }
+}
+
+fibonacciLista();
+
